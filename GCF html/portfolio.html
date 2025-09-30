@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Runak - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #111;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    /* Header */
+    .header {
+      background: url('https://images.pexels.com/photos/1072179/pexels-photo-1072179.jpeg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    .header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid white;
+    }
+    .header h1 {
+      margin-top: 10px;
+      font-size: 28px;
+    }
+
+    /* Articles */
+    .articles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 10px;
+      font-size: 18px;
+    }
+    .card p {
+      margin: 0 10px 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+    }
+
+    .navbar a:hover{
+      color:red;
+    }
+
+    /* Footer */
+    .footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">Runak Army</div>
+    <div>
+      <a href="#">Home</a>
+      <a href="#">Graphic Design</a>
+      <a href="#">Audio</a>
+      <a href="#">Videography</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <img src="dummyface.jpg" alt="Profile Photo">
+    <h1>Runak Army</h1>
+  </div>
+
+  <!-- Articles --> 
+  <div class="articles">
+    <div class="card">
+      <img src="l1.jpg" alt="Article 1">
+      <h3>2023 Fourth Quarter & Full-Year Results</h3>
+      <p>SiriusXM is the leading audio entertainment company in North America...</p>
+    </div>
+    <div class="card">
+      <img src="l3.jpg" alt="Article 2">
+      <h3>"demo nights." and the process of grief</h3>
+      <p>You can witness the mark of grief if you recognize the signs...</p>
+    </div>
+    <div class="card">
+      <img src="l4.jpg" alt="Article 3">
+      <h3>Hans Pucket - "No Drama"</h3>
+      <p>A new single from New Zealand's Hans Pucket is out now...</p>
+    </div>
+    <div class="card">
+      <img src="l2.webp" alt="Article 4">
+      <h3>Running Non-Stop</h3>
+      <p>Runak Army’ unbelievable drive to create...</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 Runak Army | Portfolio Website
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Runak resturant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+    }
+    header {
+      background-color: #d35400;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      padding: 30px;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80') no-repeat center/cover;
+      color: white;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 40px;
+      text-shadow: 2px 2px 4px #000;
+    }
+    .hero p {
+      font-size: 18px;
+      text-shadow: 1px 1px 3px #000;
+    }
+    .menu {
+      padding: 20px;
+    }
+    .menu h2 {
+      text-align: center;
+    }
+    .dishes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .dish {
+      background: white;
+      margin: 10px;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 250px;
+      text-align: center;
+    }
+    .dish img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .about, .contact {
+      padding: 20px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Runak Restaurant</h1>
+    <p>Delicious Food, Great Vibes</p>
+  </header>
+
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to Our Restaurant</h1>
+    <p>Enjoy tasty meals and warm hospitality.</p>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>Our Menu</h2>
+    <div class="dishes">
+      <div class="dish">
+        <img src="pizza.jpg" alt="Pizza">
+        <h3>Pizza - ₹199</h3>
+        <p>Cheesy and delicious with fresh toppings.</p>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Burger">
+        <h3>Burger - ₹149</h3>
+        <p>Juicy patty with fresh veggies and sauces.</p>
+      </div>
+      <div class="dish">
+        <img src="pasta.jpg" alt="Pasta">
+        <h3>Pasta - ₹179</h3>
+        <p>Creamy pasta made with love.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80" alt="Restaurant" style="max-width:100%; border-radius:10px; margin:15px 0;">
+    <p>We started with a dream to serve fresh and tasty food. Come dine with us and be part of our family!</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Address: 123 Food Street, City</p>
+    <p>📞 Phone: +91 1234567899</p>
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=600&q=80" alt="Dining" style="max-width:100%; border-radius:10px; margin-top:10px;">
+  </section>
+
+  <footer>
+    <p>© 2025 My Creative Restaurant. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f9f9f9;
+        }
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .options label {
+            display: block;
+            padding: 5px;
+            margin: 4px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .options input {
+            margin-right: 10px;
+        }
+        .submit {
+            display: block;
+            margin: auto;
+            padding: 10px 20px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .submit:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Simple Quiz</h1>
+    <form>
+        <div class="question">
+            <p>1. What does HTML stand for?</p>
+            <div class="options">
+                <label><input type="radio" name="q1"> Hyper Text Markup Language</label>
+                <label><input type="radio" name="q1"> Home Tool Markup Language</label>
+                <label><input type="radio" name="q1"> Hyperlinks and Text Mark Language</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>2. Which tag is used for the largest heading?</p>
+            <div class="options">
+                <label><input type="radio" name="q2"> &lt;h1&gt;</label>
+                <label><input type="radio" name="q2"> &lt;h3&gt;</label>
+                <label><input type="radio" name="q2"> &lt;h6&gt;</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>3. Which attribute is used to add a link?</p>
+            <div class="options">
+                <label><input type="radio" name="q3"> src</label>
+                <label><input type="radio" name="q3"> href</label>
+                <label><input type="radio" name="q3"> link</label>
+            </div>
+        </div>
+
+        <button type="submit" class="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
